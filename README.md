@@ -1,22 +1,54 @@
-# Hi, I'm Prakash Monis 👋
+<h1 align="center">Hi there, I'm Prakash Monis 👋</h1>
+<h3 align="center">Software / Web Developer</h3>
 
-### Computer Science Student | Full Stack Developer
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Building+things+for+the+web;PHP+%7C+Python+%7C+HTML+%7C+CSS;Always+learning+something+new" alt="Typing SVG" />
+</p>
 
-- 🔭 Currently working on MERN projects
-- 🌱 Learning DSA and Software Engineering
-- 💻 Interested in Web Development, Python and AI/ML
-- 📫 Connect with me on LinkedIn
+---
 
-## 🛠️ Tech Stack
+### 🚀 About Me
 
-Java | Python | JavaScript | React | Node.js | Express | MongoDB | Flask
+- 💻 I build web apps and small tools — from full projects to quick automation scripts
+- 🌱 Currently sharpening my skills across the stack
+- 📫 Reach me on GitHub — [@Prakashmonis05](https://github.com/Prakashmonis05)
 
-## 📌 Projects
+---
 
-- eVote — MERN/PHP based voting system
-- AgriReach — Agriculture platform with Flask
-- Expense Tracker — Flask + SQLite
+### 🛠️ Tech Stack
 
-## 📊 GitHub Stats
+<p align="left">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+</p>
 
-![GitHub Stats](...)
+---
+
+### 📌 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [WordWander](https://github.com/Prakashmonis05/WordWander) | Full version of the WordWander app | PHP |
+| [WordWander (HTML Version)](https://github.com/Prakashmonis05/WordWander-HTML-Version) | Front-end version of WordWander | HTML |
+| [Portfolio](https://github.com/Prakashmonis05/Portfolio-master) | Personal portfolio website | CSS |
+| [Daily Quote Generator](https://github.com/Prakashmonis05/Daily-quote-using-api) | Fetches and displays a daily quote via API | HTML |
+| [QR Code Generator](https://github.com/Prakashmonis05/Qr-Code-Generator-using-qrcode-library) | Generates QR codes using the `qrcode` library | Python |
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Prakashmonis05&show_icons=true&theme=default&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prakashmonis05&layout=compact&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Prakashmonis05&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+<p align="center">⭐ Thanks for stopping by — check out my pinned repos above!</p>
