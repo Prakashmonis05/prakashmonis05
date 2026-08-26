@@ -49,6 +49,4 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Prakashmonis05&hide_border=true" alt="GitHub Streak" />
 </p>
 
----
-
 <p align="center">⭐ Thanks for stopping by — check out my pinned repos above!</p>
