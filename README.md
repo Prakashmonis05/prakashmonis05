@@ -49,7 +49,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-  <img alt="snake animation" src="https://raw.githubusercontent.com/shashidharak89/shashidharak89/output/github-snake-pink.svg" width="95%" />
+  <img alt="snake animation" src="https://raw.githubusercontent.com/prakashmonis05/prakashmonis05/output/github-snake-pink.svg" width="95%" />
 </picture>
 
 ---
